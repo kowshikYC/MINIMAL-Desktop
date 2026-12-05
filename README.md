@@ -1,4 +1,4 @@
-# QuietDesktop
+# MINIMAL-Desktop
 
 A native Windows 11 wallpaper app with a live weekday, date, and clock. Includes a Minimal Waves preset, image and video wallpaper support, and a tray menu for editing settings.
 
