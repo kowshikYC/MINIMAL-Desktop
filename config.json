@@ -1,0 +1,16 @@
+{
+  "wallpaper": "minimal-waves.jpg",
+  "centeredClock": true,
+  "weekdayFont": "Anurati",
+  "weekdaySize": 88,
+  "font": "Quicksand",
+  "fontSize": 21,
+  "dateSize": 22,
+  "color": "#FFFFFF",
+  "shadowOpacity": 0,
+  "use24Hour": true,
+  "showSeconds": false,
+  "dateFormat": "dd MMM yyyy",
+  "clockXPercent": 50,
+  "clockYPercent": 50
+}
